@@ -54,7 +54,7 @@ Since Finamp is a client for the [Jellyfin server](https://github.com/jellyfin/j
 | iOS | [AppStore](https://apps.apple.com/us/app/finamp/id1574922594), [TestFlight](https://testflight.apple.com/join/UqHTQTSs) |
 | Linux | [Flatpak via Flathub](https://flathub.org/en/apps/com.unicornsonlsd.finamp), [Arch via AUR](https://aur.archlinux.org/packages/finamp-bin) |
 | Mac | through [GitHub Release](https://github.com/UnicornsOnLSD/finamp/releases) |
-| Widows | through [GitHub Release](https://github.com/UnicornsOnLSD/finamp/releases) |
+| Windows | through [GitHub Release](https://github.com/UnicornsOnLSD/finamp/releases) |
 
 ## Guides & Further Reading (TODO: link to further pages)
 - Offline Mode + Automation
