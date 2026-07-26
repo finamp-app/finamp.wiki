@@ -57,7 +57,7 @@ Since Finamp is a client for the [Jellyfin server](https://github.com/jellyfin/j
 | Windows | through [GitHub Release](https://github.com/UnicornsOnLSD/finamp/releases) |
 
 ## Guides & Further Reading (TODO: link to further pages)
-- Offline Mode + Automation
+- [Offline Mode + Automation](https://github.com/finamp-app/finamp/wiki/Offline-Mode)
 - Transcoding
 - Player Screen
 - Volume Normalization
