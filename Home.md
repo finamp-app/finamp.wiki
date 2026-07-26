@@ -1,5 +1,7 @@
 > [!IMPORTANT]  
 > This Wiki is Work in progress and thus may not be complete or accurate.
+>
+> However, everyone is able to edit the Wiki! **You** can help and extend, correct or improve it!
 
 # Welcome to the Finamp User Documentation!
 
