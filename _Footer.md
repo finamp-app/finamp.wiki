@@ -1,0 +1,1 @@
+Finamp is free and volunteer driven and not affiliated with the [Official Jellyfin Project](https://github.com/Jellyfin/). Consider supporting [our](https://github.com/finamp-app/finamp/graphs/contributors) and [Jellyfin's](https://github.com/orgs/jellyfin/people) Contributors! 
