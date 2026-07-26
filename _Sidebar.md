@@ -1,4 +1,4 @@
 > [!NOTE]
 >
-> The Wiki is free for anyone to edit!   
-> You can help to improve, fix and extend it!
+> You can help to improve, fix and extend this Wiki!
+> Anyone is allowed to edit at any time!   
