@@ -70,7 +70,7 @@ Since Finamp is a client for the [Jellyfin server](https://github.com/jellyfin/j
 ...
 
 ## Planned Features / Roadmap (TODO: link to new pages)
-
+V
 ...
 
 ## FAQ (TODO: link to new pages)
